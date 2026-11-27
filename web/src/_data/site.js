@@ -23,6 +23,7 @@ module.exports = {
     { href: "/kdo-jsem/",  label: "Kdo jsem",           key: "kdo-jsem" },
     { href: "/sluzby/",    label: "Služby",             key: "sluzby" },
     { href: "/cenik/",     label: "Ceník",              key: "cenik" },
+    { href: "/darkove-poukazy/", label: "Dárkové poukazy", key: "darkove-poukazy" },
     { href: "/vikend/",    label: "Víkend s FIT4WOMEN", key: "vikend" },
     { href: "/kontakt/",   label: "Kontakt",            key: "kontakt" },
   ],
