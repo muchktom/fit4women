@@ -438,6 +438,8 @@ details.faq .a{padding:0 0 20px;color:var(--muted)}
 .voucher-card h2{margin:0 0 10px;color:var(--plum-900);font-size:1.45rem}
 .voucher-card p{margin:0 0 22px;color:var(--muted)}
 .voucher-card .btn{margin-top:auto}
+.voucher-card .voucher-whatsapp{margin-top:12px;color:var(--purple-700);font-size:.9rem;font-weight:700}
+.voucher-card .voucher-whatsapp:hover{text-decoration:underline}
 
 /* ---------- Footer ---------- */
 footer.site{background:var(--plum-900);color:#e8dcec;padding:56px 0 26px;position:relative}
