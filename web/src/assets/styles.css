@@ -416,6 +416,12 @@ details.faq .a{padding:0 0 20px;color:var(--muted)}
 .camp-card li::before{content:"✓";position:absolute;left:0;color:var(--purple-500);font-weight:700}
 .camp-card.storno li::before{content:"•";color:var(--taupe-700)}
 .camp-card-note{margin:14px 0 0;color:var(--ink);line-height:1.6}
+.archive-weekend{max-width:760px;margin:0 auto;padding:32px;border:1px solid var(--taupe-200);
+  border-radius:var(--radius);background:var(--sand-50);box-shadow:var(--shadow-sm);text-align:center}
+.archive-weekend h3{margin:0 0 8px;color:var(--plum-900);font-size:1.5rem}
+.archive-weekend p{color:var(--muted)}
+.archive-weekend .archive-weekend-date{margin:0 0 20px;font-size:.92rem}
+.archive-weekend .btn{margin-top:8px}
 
 /* ---------- Footer ---------- */
 footer.site{background:var(--plum-900);color:#e8dcec;padding:56px 0 26px;position:relative}

@@ -1,106 +1,24 @@
 ---
 layout: base.njk
 active: vikend
-title: "Víkend s FIT4WOMEN – podzimní camp pro ženy | FIT4WOMEN"
-description: "Podzimní FIT4WOMEN camp 20.–22. 11. 2026 na Tvrzi Krassa v Podještědí. 4 tréninky, wellness, plná penze a skvělá parta žen. Rezervuj si místo."
+title: "Víkend s FIT4WOMEN – proběhlé víkendy | FIT4WOMEN"
+description: "Ohlédni se za proběhlými víkendy FIT4WOMEN. Podívej se na Instagram, jak jsme si užily víkend na Tvrzi Krassa."
 ---
 {% import "components.njk" as c %}
 
-{{ c.pageHero("Podzimní FIT4WOMEN camp", "Udělej si víkend pro sebe: trénink, regenerace a parta žen na stejné vlně.", "Zbývá poslední 1 místo!") }}
+{{ c.pageHero("Víkend s FIT4WOMEN", "Víkendy plné pohybu, odpočinku a skvělé party žen.") }}
 
 <section class="bg-white">
   <div class="wrap">
-    <div class="camp-hero">
-      <div class="cap">
-        <h2>Tvrz Krassa, Podještědí</h2>
-        <div class="camp-facts">
-          <div><span>Termín</span><b>20.–22. 11. 2026</b></div>
-          <div><span>Cena</span><b>5 990 Kč</b></div>
-          <div><span>Místo</span><b>Osečná – Chrastná 17</b></div>
-        </div>
-      </div>
-    </div>
+    {{ c.sectionHead("Proběhlé víkendy", "Ohlédni se za společnými zážitky.", "FIT4WOMEN") }}
 
-    <div class="prose" style="margin-top:36px">
-      <p>Nádherný, citlivě zrekonstruovaný historický komplex s moderním komfortem. Utečeme od všedních dní, protáhneme tělo, vyčistíme hlavu a užijeme si čas ve skvělé partě.</p>
-    </div>
-
-    <div class="camp-grid">
-      {% call c.campCard("Program", false, "Veškerý program je dobrovolný. Tento víkend je o TOBĚ. Vyber si, co ti vyhovuje, co tě baví, dobij baterky a užij si víkend s FIT4WOMEN! 💜") %}
-        <li>4 tréninkové lekce FIT4WOMEN – síla, kondice a mobilita -     s variantami podle tvých možností</li>
-        <li>Společné aktivity – vyzkoušíš nové věci, které ti ukážou, co všechno zvládneš</li>
-        <li>Seznamovací a sebepoznavácí večery - možná budeš odjíždět zase více jako TY 💜</li>
-        <li>Bonus: možnost osobní konzultace s lektorkou (nutno rezervovat předem – bez doplatku)</li>
-        <li>Možnost využít místní Wellness centrum – finská sauna a vířivka</li>
-      {% endcall %}
-      {% call c.campCard("Ubytování a strava") %}
-        <li>Stylové 2 až 3 lůžkové pokoje s vlastním příslušenstvím (možnost individuálního pokoje v rámci apartmánu)</li>
-        <li>Plná penze – snídaně (teplý i studený bufet)</li>
-        <li>Oběd – polévka, hlavní chod, salátový bar, dezert</li>
-        <li>Večeře – teplá večeře, salátový bar, dezert</li>
-      {% endcall %}
-      {% call c.campCard("Co není v ceně") %}
-        <li>Doprava vlastní – před pobytem tě propojím ve skupině pro domluvu spolujízdy</li>
-        <li>Wellness navíc: 400 Kč / 2 hodiny / osoba</li>
-      {% endcall %}
-      {% call c.campCard("Storno podmínky", true) %}
-        <li>Do 30. 9. 2026: při zrušení vráceno 50 % z celkové ceny</li>
-        <li>Od 1. 10. do 31. 10. 2026: vráceno 25 % z celkové ceny</li>
-        <li>Od 1. 11. 2026: částka se nevrací (lze za sebe najít náhradu)</li>
-      {% endcall %}
-    </div>
+    <article class="archive-weekend">
+      <h3>Víkend na Krasse</h3>
+      <p class="archive-weekend-date">20.–22. 11. 2026 · Tvrz Krassa, Podještědí</p>
+      <p>FIT4WOMEN víkend proběhl, chceš vidět, jak jsme si ho užily? Mrkni na Instagram:</p>
+      <a class="btn btn-primary" href="https://www.instagram.com/reel/DgFfyEZISsu/?utm_source=ig_web_copy_link&amp;knvt=MzRlODBiNWFlZA==&amp;avpt=MzRlODBiNWFlZA==" target="_blank" rel="noopener noreferrer">
+        FIT4WOMEN.CZ
+      </a>
+    </article>
   </div>
 </section>
-
-<!-- ===== PŘIHLÁŠENÍ ===== -->
-<section id="prihlaseni" class="bg-white">
-  <div class="wrap">
-    {{ c.sectionHead("Zarezervuj si místo včas", "Rezervaci ti potvrdím e-mailem.", "Rezervace") }}
-    <div class="gform-embed gform-weekend">
-      <iframe title="Rezervační formulář – Víkend s FIT4WOMEN" loading="lazy" src="https://docs.google.com/forms/d/e/1FAIpQLSdyXB3WBO12KmGi-OSzgQ7C-QphTEsOkhua1e4J4gDfYHuK_Q/viewform?embedded=true&entry.24654794=1" width="640" height="1280" frameborder="0" marginheight="0" marginwidth="0">Načítání…</iframe>
-    </div>
-  </div>
-</section>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Event",
-  "name": "Podzimní FIT4WOMEN camp",
-  "description": {{ description | dump | safe }},
-  "startDate": "2026-11-20",
-  "endDate": "2026-11-22",
-  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "eventStatus": "https://schema.org/EventScheduled",
-  "image": "{{ site.url }}{{ '/assets/images/og-share.jpg' | url }}",
-  "location": {
-    "@type": "Place",
-    "name": "Tvrz Krassa",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Chrastná 17",
-      "addressLocality": "Osečná",
-      "addressCountry": "CZ"
-    }
-  },
-  "organizer": {
-    "@type": "Person",
-    "name": {{ site.contact.name | dump | safe }},
-    "url": "{{ site.url }}/kdo-jsem/"
-  },
-  "performer": {
-    "@type": "Person",
-    "name": {{ site.contact.name | dump | safe }},
-    "jobTitle": {{ site.contact.role | dump | safe }},
-    "url": "{{ site.url }}/kdo-jsem/"
-  },
-  "offers": {
-    "@type": "Offer",
-    "price": "5990",
-    "priceCurrency": "CZK",
-    "availability": "https://schema.org/InStock",
-    "url": "{{ site.url }}/vikend/",
-    "validFrom": "2026-07-25T00:00:00+02:00"
-  }
-}
-</script>
