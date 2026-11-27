@@ -22,13 +22,13 @@
 <meta property="og:title" content="{{ title }}">
 <meta property="og:description" content="{{ description }}">
 <meta property="og:url" content="{{ site.url }}{{ page.url }}">
-<meta property="og:image" content="{{ site.url }}{{ (ogImage or '/assets/images/og-share.jpg') | url }}">
-<meta property="og:image:width" content="{{ ogImageWidth or 1200 }}">
-<meta property="og:image:height" content="{{ ogImageHeight or 630 }}">
+<meta property="og:image" content="{{ site.url }}{{ (ogImage or '/assets/brand/logo-wordmark.png') | url }}">
+<meta property="og:image:width" content="{{ ogImageWidth or 600 }}">
+<meta property="og:image:height" content="{{ ogImageHeight or 272 }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ title }}">
 <meta name="twitter:description" content="{{ description }}">
-<meta name="twitter:image" content="{{ site.url }}{{ (ogImage or '/assets/images/og-share.jpg') | url }}">
+<meta name="twitter:image" content="{{ site.url }}{{ (ogImage or '/assets/brand/logo-wordmark.png') | url }}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap">
@@ -42,7 +42,7 @@
   "name": "FIT4WOMEN",
   "url": site.url,
   "description": description,
-  "image": site.url + ((ogImage or '/assets/images/og-share.jpg') | url),
+  "image": site.url + ((ogImage or '/assets/brand/logo-wordmark.png') | url),
   "telephone": site.contact.phone,
   "email": site.contact.email,
   "priceRange": "130–600 Kč",
