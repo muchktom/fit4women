@@ -371,7 +371,8 @@ details.faq .a{padding:0 0 20px;color:var(--muted)}
 .gform-weekend iframe{height:1230px}
 
 /* ---------- Kontakt ---------- */
-.contact-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:50px}
+.contact-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:18px}
+.contact-whatsapp{display:flex;justify-content:center;margin-bottom:50px}
 .cc{background:#fff;border:1px solid var(--taupe-200);border-radius:var(--radius);padding:28px 26px;
   box-shadow:var(--shadow-sm);text-align:center}
 .cc .ic{width:56px;height:56px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;
