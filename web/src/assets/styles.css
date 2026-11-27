@@ -385,6 +385,8 @@ details.faq .a{padding:0 0 20px;color:var(--muted)}
 .cc:nth-child(2) .ic{background:var(--pink-100)}
 .cc:nth-child(2) .ic svg{stroke:var(--pink-500)}
 .cc:nth-child(2) h3{color:var(--pink-500)}
+.contact-whatsapp-link{display:block;margin-top:8px;color:var(--purple-700);font-size:.88rem;font-weight:700}
+.contact-whatsapp-link:hover{text-decoration:underline}
 .cc:nth-child(3) .ic{background:var(--teal-100)}
 .cc:nth-child(3) .ic svg{stroke:var(--teal-500)}
 .cc:nth-child(3) h3{color:var(--teal-500)}
