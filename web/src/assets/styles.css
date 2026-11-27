@@ -431,7 +431,7 @@ details.faq .a{padding:0 0 20px;color:var(--muted)}
 .voucher-card{overflow:hidden;border:1px solid var(--taupe-200);border-radius:var(--radius);
   background:var(--sand-50);box-shadow:var(--shadow-sm);display:flex;flex-direction:column}
 .voucher-preview{padding:18px;background:#fff;border-bottom:1px solid var(--taupe-200)}
-.voucher-preview img{display:block;width:100%;height:auto;max-height:440px;object-fit:contain}
+.voucher-preview img{display:block;width:min(100%,360px);height:auto;max-height:260px;margin:0 auto;object-fit:contain}
 .voucher-card-content{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding:24px 26px}
 .voucher-card h2{margin:0 0 10px;color:var(--plum-900);font-size:1.45rem}
 .voucher-card p{margin:0 0 22px;color:var(--muted)}

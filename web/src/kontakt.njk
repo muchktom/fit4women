@@ -36,5 +36,17 @@ description: "Kontakt na Petru Váňovou (FIT4WOMEN) – telefon, e-mail, Instag
     <p class="center" style="margin-top:14px;font-size:.9rem;color:var(--muted)">
       Páteční lekce také na hřišti Oplanská (Druhanická × Oplanská, Újezd nad Lesy).
     </p>
+
+    <div id="formular" style="margin-top:64px">
+      {{ c.sectionHead("Napiš mi", "Máš otázku nebo zájem o dárkový poukaz? Vyplň krátký formulář.", "Kontakt") }}
+      <form class="form" data-mailform data-subject="Zpráva z webu FIT4WOMEN" data-to="{{ site.contact.email }}">
+        {{ c.formField("Jméno", "jmeno", "text", true) }}
+        {{ c.formField("Telefon", "telefon", "tel", true) }}
+        {{ c.formField("E-mail", "email", "email", true) }}
+        {{ c.formTextarea("S čím ti mohu pomoci?", "zprava", "", true) }}
+        <button class="btn btn-primary submit" type="submit">Odeslat zprávu</button>
+        <p class="hint">Po odeslání se otevře tvůj e-mailový klient.</p>
+      </form>
+    </div>
   </div>
 </section>

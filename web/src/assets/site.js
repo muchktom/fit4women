@@ -14,6 +14,16 @@ document.addEventListener("DOMContentLoaded", function () {
       burger.setAttribute("aria-expanded", open ? "true" : "false");
     });
   }
+
+  var message = document.querySelector("#formular textarea[name='zprava']");
+  var voucherType = new URLSearchParams(window.location.search).get("poukaz");
+  if (message && !message.value) {
+    if (voucherType === "skupinovy") {
+      message.value = "Dobrý den, mám zájem o poukaz na 10 skupinových lekcí.";
+    } else if (voucherType === "individualni") {
+      message.value = "Dobrý den, mám zájem o poukaz na 10 individuálních tréninků.";
+    }
+  }
 });
 
 /* ---- Formuláře bez backendu: fallback přes e-mail ----
