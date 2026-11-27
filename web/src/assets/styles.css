@@ -126,9 +126,14 @@ header.site .brand img{height:56px;width:auto;max-width:none;display:block}
 .hero-media{position:relative;display:grid;place-items:center;min-width:0;isolation:isolate}
 .hero-media::before{content:"";position:absolute;inset:-8%;z-index:-1;pointer-events:none;
   background:url("../brand/hero-splatter.svg") center/contain no-repeat}
+.soft-edge-photo{-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 2%,#000 98%,transparent 100%),
+    linear-gradient(to bottom,transparent 0%,#000 2%,#000 98%,transparent 100%);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to right,transparent 0%,#000 2%,#000 98%,transparent 100%),
+    linear-gradient(to bottom,transparent 0%,#000 2%,#000 98%,transparent 100%);
+  mask-composite:intersect}
 .hero-photo{height:auto;object-fit:cover}
-.hero-photo.main{position:relative;width:min(90%,520px);aspect-ratio:1448/1080;
-  border-radius:46% 54% 59% 41% / 43% 43% 57% 57%;
+.hero-photo.main{position:relative;width:min(100%,560px);aspect-ratio:1448/1080;border-radius:8px;
   box-shadow:0 18px 42px rgba(46,31,61,.16)}
 .hero-photo.sub{width:min(38%,180px);aspect-ratio:1;right:9%;bottom:11%;border-width:4px;
   box-shadow:0 16px 40px rgba(46,31,61,.4)}
@@ -275,11 +280,10 @@ details.faq .a{padding:0 0 20px;color:var(--muted)}
 /* Story (Kdo jsem) */
 .story{display:grid;grid-template-columns:340px 1fr;gap:44px;align-items:start}
 .story .portrait{position:relative;isolation:isolate}
-.story .portrait::after{content:"";position:absolute;inset:0;pointer-events:none;
-  background:
-    linear-gradient(to right,#fff 0%,rgba(255,255,255,0) 10%,rgba(255,255,255,0) 90%,#fff 100%),
-    linear-gradient(to bottom,#fff 0%,rgba(255,255,255,0) 10%,rgba(255,255,255,0) 90%,#fff 100%)}
-.story .portrait img{width:100%;height:auto;object-fit:contain;display:block}
+.story .portrait::before{content:"";position:absolute;inset:-8%;z-index:-1;pointer-events:none;
+  background:url("../brand/hero-splatter.svg") center/contain no-repeat}
+.story .portrait img{width:100%;height:auto;object-fit:contain;display:block;border-radius:8px;
+  box-shadow:0 18px 42px rgba(46,31,61,.12)}
 .story > div:not(.portrait) > p:first-child{margin-top:0}
 .story-section{padding:52px 0}
 .story h2:first-child{margin-top:0}
@@ -472,10 +476,6 @@ footer.site::before{content:"";position:absolute;top:0;left:0;right:0;height:4px
   .story-section{padding:20px 0}
   .story{gap:16px}
   .story .portrait{width:100%;max-width:360px;margin:0 auto}
-  .story .portrait::after{background:
-    linear-gradient(to right,#fff 0%,rgba(255,255,255,0) 14%,rgba(255,255,255,0) 86%,#fff 100%),
-    linear-gradient(to bottom,#fff 0%,rgba(255,255,255,0) 7%,rgba(255,255,255,0) 93%,#fff 100%)}
-  .story .portrait img{aspect-ratio:1/1;object-position:center 30%}
   .ref-carousel-track{flex-direction:column;overflow-x:hidden;gap:16px}
   .ref-carousel-track .ref{flex:0 0 auto;width:100%}
   /* Hero: text nad fotkou, fotka na plnou šířku */
