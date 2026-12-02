@@ -6,73 +6,72 @@ description: "Udělej si víkend pro sebe na FIT4WOMEN campu na Tvrzi Krassa 8.�
 ---
 {% import "components.njk" as c %}
 
-<section class="camp-hero">
-  <img class="camp-hero-image" src="{{ '/assets/images/sal-camp.jpg' | url }}" alt="Sál na Tvrzi Krassa připravený na cvičení" fetchpriority="high">
-  <a class="camp-archive-link" href="#probehle-vikendy">Informace o předchozích víkendech</a>
-  <div class="camp-hero-title">
-    <h1>FIT4WOMEN Camp<br>Tvrz Krassa<br>8.–10. 10. 2027</h1>
-  </div>
-</section>
+<section class="bg-white weekend-page">
+  <div class="wrap weekend-layout">
+    <aside id="probehle-vikendy" class="weekend-archive">
+      <a class="camp-archive-link" href="#probehle-vikendy">Informace o předchozích víkendech</a>
+      {{ c.sectionHead("Proběhlé víkendy", "Ohlédnutí za společnými zážitky.", "FIT4WOMEN", true) }}
+      <article class="archive-weekend">
+        <h3>Víkend na Krasse</h3>
+        <p class="archive-weekend-date">20.–22. 11. 2026 · Tvrz Krassa</p>
+        <p>Víkend s FIT4WOMEN proběhl a byl úúžasnej! Díky holky! 💜 Chceš se podívat, jak jsme si víkend užily? Mrkni na Instagram:</p>
+        <a class="btn btn-primary" href="https://www.instagram.com/reel/DgFfyEZISsu/?utm_source=ig_web_copy_link&amp;knvt=MzRlODBiNWFlZA==&amp;avpt=MzRlODBiNWFlZA==" target="_blank" rel="noopener noreferrer">Podívat se na Instagram</a>
+      </article>
+    </aside>
 
-<section class="bg-white">
-  <div class="wrap">
-    <div class="camp-facts camp-facts-upcoming">
-      <div><span>Termín</span><b>8.–10. 10. 2027</b></div>
-      <div><span>Místo</span><b>Tvrz Krassa, Podještědí</b></div>
-      <div><span>Adresa</span><b>Osečná – Chrastná 17</b></div>
+    <div class="weekend-upcoming">
+      <div class="camp-hero">
+        <div class="camp-hero-photo">
+          <img class="camp-hero-image" src="{{ '/assets/images/sal-camp.jpg' | url }}" alt="Sál na Tvrzi Krassa připravený na cvičení" fetchpriority="high">
+          <div class="camp-hero-title">
+            <h1>FIT4WOMEN Camp<br>Tvrz Krassa<br>8.–10. 10. 2027</h1>
+          </div>
+        </div>
+        <div class="camp-hero-summary">
+          <div class="camp-facts camp-facts-upcoming">
+            <div><span>Termín</span><b>8.–10. 10. 2027</b></div>
+            <div><span>Místo</span><b>Tvrz Krassa, Podještědí</b></div>
+            <div><span>Adresa</span><b>Osečná – Chrastná 17</b></div>
+          </div>
+          <p>Udělej si víkend pro sebe: užij si pohyb, odpočinek a čas ve skvělé partě žen. Nádherný historický komplex nabízí moderní komfort i prostor pro regeneraci.</p>
+          <p class="camp-promo"><strong>Do konce roku wellness v ceně pobytu!</strong></p>
+        </div>
+      </div>
+
+      <div class="camp-grid">
+        {% call c.campCard("Program", false, "Veškerý program je dobrovolný. Tento víkend je o TOBĚ. Vyber si, co ti vyhovuje, dobij baterky a užij si víkend s FIT4WOMEN! 💜") %}
+          <li>4 tréninkové lekce FIT4WOMEN – síla, kondice a mobilita s variantami podle tvých možností</li>
+          <li>Společné aktivity a nové pohybové zážitky</li>
+          <li>Seznamovací a sebepoznávací večery</li>
+          <li>Možnost osobní konzultace s lektorkou</li>
+          <li>2 hodiny wellness v ceně pobytu při rezervaci do konce roku</li>
+        {% endcall %}
+        {% call c.campCard("Ubytování a strava") %}
+          <li>Stylové 2 až 3 lůžkové pokoje s vlastním příslušenstvím</li>
+          <li>Plná penze – snídaně s teplým i studeným bufetem</li>
+          <li>Oběd – polévka, hlavní chod a dezert</li>
+          <li>Večeře – teplé jídlo, salátový bar</li>
+        {% endcall %}
+        {% call c.campCard("Co není v ceně") %}
+          <li>Doprava vlastní – před pobytem tě propojím ve skupině pro domluvu spolujízdy</li>
+        {% endcall %}
+        {% call c.campCard("Storno podmínky", true) %}
+          <li>Podrobnosti storno podmínek ti zašlu při potvrzení rezervace.</li>
+        {% endcall %}
+      </div>
+
+      <div id="prihlaseni" class="weekend-registration">
+        {{ c.sectionHead("Přihlášení na víkend", "Vyplň krátký formulář a ozvu se ti e-mailem s podrobnostmi.", "Rezervace", true) }}
+        <form class="form" data-mailform data-subject="Přihláška na FIT4WOMEN Camp Tvrz Krassa 2027" data-to="fit4womenujezd@gmail.com">
+          {{ c.formField("Jméno", "jmeno", "text", true) }}
+          {{ c.formField("Telefon", "telefon", "tel", true) }}
+          {{ c.formField("E-mail", "email", "email", true) }}
+          {{ c.formTextarea("S čím ti mohu pomoci?", "zprava", "Mám zájem o víkend na Tvrzi Krassa 8.–10. 10. 2027.", true) }}
+          <button class="btn btn-primary submit" type="submit">Odeslat přihlášku</button>
+          <p class="hint">Po odeslání se otevře tvůj e-mailový klient.</p>
+        </form>
+      </div>
     </div>
-
-    <div class="prose" style="margin-top:32px">
-      <p>Udělej si víkend pro sebe: užij si pohyb, odpočinek a čas ve skvělé partě žen. Nádherný, citlivě zrekonstruovaný historický komplex nabízí moderní komfort i prostor pro regeneraci.</p>
-      <p class="camp-promo"><strong>Do konce roku wellness v ceně pobytu!</strong></p>
-    </div>
-
-    <div class="camp-grid">
-      {% call c.campCard("Program", false, "Veškerý program je dobrovolný. Tento víkend je o TOBĚ. Vyber si, co ti vyhovuje, dobij baterky a užij si víkend s FIT4WOMEN! 💜") %}
-        <li>4 tréninkové lekce FIT4WOMEN – síla, kondice a mobilita s variantami podle tvých možností</li>
-        <li>Společné aktivity a nové pohybové zážitky</li>
-        <li>Seznamovací a sebepoznávací večery</li>
-        <li>Možnost osobní konzultace s lektorkou</li>
-        <li>2 hodiny wellness v ceně pobytu při rezervaci do konce roku</li>
-      {% endcall %}
-      {% call c.campCard("Ubytování a strava") %}
-        <li>Stylové 2 až 3 lůžkové pokoje s vlastním příslušenstvím</li>
-        <li>Plná penze – snídaně s teplým i studeným bufetem</li>
-        <li>Oběd – polévka, hlavní chod, salátový bar a dezert</li>
-        <li>Večeře – teplé jídlo, salátový bar a dezert</li>
-      {% endcall %}
-      {% call c.campCard("Co není v ceně") %}
-        <li>Doprava vlastní – před pobytem tě propojím ve skupině pro domluvu spolujízdy</li>
-      {% endcall %}
-      {% call c.campCard("Storno podmínky", true) %}
-        <li>Podrobnosti storno podmínek ti zašlu při potvrzení rezervace.</li>
-      {% endcall %}
-    </div>
-  </div>
-</section>
-
-<section id="prihlaseni" class="bg-white">
-  <div class="wrap">
-    {{ c.sectionHead("Přihlášení na víkend", "Vyplň krátký formulář a ozvu se ti e-mailem s podrobnostmi.", "Rezervace") }}
-    <form class="form" data-mailform data-subject="Přihláška na FIT4WOMEN Camp Tvrz Krassa 2027" data-to="fit4womenujezd@gmail.com">
-      {{ c.formField("Jméno", "jmeno", "text", true) }}
-      {{ c.formField("Telefon", "telefon", "tel", true) }}
-      {{ c.formField("E-mail", "email", "email", true) }}
-      {{ c.formTextarea("S čím ti mohu pomoci?", "zprava", "Mám zájem o víkend na Tvrzi Krassa 8.–10. 10. 2027.", true) }}
-      <button class="btn btn-primary submit" type="submit">Odeslat přihlášku</button>
-      <p class="hint">Po odeslání se otevře tvůj e-mailový klient.</p>
-    </form>
-  </div>
-</section>
-
-<section id="probehle-vikendy" class="bg-lav">
-  <div class="wrap">
-    {{ c.sectionHead("Proběhlé víkendy", "Víkend s FIT4WOMEN proběhl a byl úúžasnej! Díky holky! 💜 Chceš se podívat, jak jsme si víkend užily? Mrkni na Instagram:", "Ohlédnutí") }}
-    <article class="archive-weekend">
-      <h3>Víkend na Krasse</h3>
-      <p class="archive-weekend-date">20.–22. 11. 2026 · Tvrz Krassa, Podještědí</p>
-      <a class="btn btn-primary" href="https://www.instagram.com/reel/DgFfyEZISsu/?utm_source=ig_web_copy_link&amp;knvt=MzRlODBiNWFlZA==&amp;avpt=MzRlODBiNWFlZA==" target="_blank" rel="noopener noreferrer">Podívat se na Instagram</a>
-    </article>
   </div>
 </section>
 
