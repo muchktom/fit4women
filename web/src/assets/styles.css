@@ -496,8 +496,8 @@ footer.site::before{content:"";position:absolute;top:0;left:0;right:0;height:4px
   .contact-cards,.maps,.camp-grid,.voucher-grid,.info-cols,.story,.form .row2,
   .hero-grid{grid-template-columns:1fr}
   .weekend-layout{grid-template-columns:1fr}
-  .weekend-archive{order:1}
-  .weekend-upcoming{order:2}
+  .weekend-upcoming{order:1}
+  .weekend-archive{order:2}
   .camp-hero-photo{min-height:300px}
   .story-section{padding:20px 0}
   .story{gap:16px}

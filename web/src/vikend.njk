@@ -18,6 +18,7 @@ description: "Udělej si víkend pro sebe na FIT4WOMEN campu na Tvrzi Krassa 8.�
     </aside>
 
     <div class="weekend-upcoming">
+      {{ c.sectionHead("Nadcházející akce", "", "", true) }}
       <div class="camp-hero">
         <div class="camp-hero-photo">
           <img class="camp-hero-image" src="{{ '/assets/images/sal-camp.jpg' | url }}" alt="Sál na Tvrzi Krassa připravený na cvičení" fetchpriority="high">
@@ -35,7 +36,12 @@ description: "Udělej si víkend pro sebe na FIT4WOMEN campu na Tvrzi Krassa 8.�
         <p>Udělej si víkend pro sebe: užij si pohyb, odpočinek a čas ve skvělé partě žen. Nádherný historický komplex nabízí moderní komfort i prostor pro regeneraci.</p>
         <p class="camp-promo"><strong>Do konce roku wellness v ceně pobytu!</strong></p>
       </div>
+    </div>
+  </div>
+</section>
 
+<section class="bg-white weekend-details">
+  <div class="wrap">
       <div class="camp-grid">
         {% call c.campCard("Program", false, "Veškerý program je dobrovolný. Tento víkend je o TOBĚ. Vyber si, co ti vyhovuje, dobij baterky a užij si víkend s FIT4WOMEN! 💜") %}
           <li>4 tréninkové lekce FIT4WOMEN – síla, kondice a mobilita s variantami podle tvých možností</li>
@@ -69,7 +75,6 @@ description: "Udělej si víkend pro sebe na FIT4WOMEN campu na Tvrzi Krassa 8.�
           <p class="hint">Po odeslání se otevře tvůj e-mailový klient.</p>
         </form>
       </div>
-    </div>
   </div>
 </section>
 
