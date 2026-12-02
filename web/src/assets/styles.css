@@ -404,10 +404,10 @@ details.faq .a{padding:0 0 20px;color:var(--muted)}
 
 /* ---------- Camp (Víkend) ---------- */
 .weekend-page{padding:52px 0}
-.weekend-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:30px;align-items:start}
+.weekend-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px;align-items:start}
 .weekend-archive{min-width:0}
 .weekend-upcoming{min-width:0}
-.camp-hero{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch;margin:0 0 30px}
+.camp-hero{display:block;margin:0 0 24px}
 .camp-hero-photo{position:relative;isolation:isolate;min-height:340px;overflow:hidden;
   border-radius:var(--radius);box-shadow:var(--shadow)}
 .camp-hero-photo::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
@@ -496,9 +496,8 @@ footer.site::before{content:"";position:absolute;top:0;left:0;right:0;height:4px
   .contact-cards,.maps,.camp-grid,.voucher-grid,.info-cols,.story,.form .row2,
   .hero-grid{grid-template-columns:1fr}
   .weekend-layout{grid-template-columns:1fr}
-  .weekend-upcoming{order:1}
-  .weekend-archive{order:2}
-  .camp-hero{grid-template-columns:1fr}
+  .weekend-archive{order:1}
+  .weekend-upcoming{order:2}
   .camp-hero-photo{min-height:300px}
   .story-section{padding:20px 0}
   .story{gap:16px}
